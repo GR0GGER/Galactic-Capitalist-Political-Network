@@ -1,18 +1,18 @@
-# Galactic Capitalist
+# <img src="Stellar-Hegemony-icon.png" alt="" width="42" align="center"> Stellar Hegemony
 
 Found an independent company in the Solara system. Build a freight fleet, hire pilots and guard your trade routes under Helion Group law.
 
-## Play version 0.5.0 · Shipyard
+## Play version 0.5.1
 
 **[Download the playable ZIP](https://github.com/GR0GGER/Galactic-Capitalist-Political-Network/archive/refs/heads/main.zip)**
 
 1. Extract the ZIP to a folder you want to keep.
-2. Open **Galactic-Capitalist.html** in a current desktop browser with WebAssembly and local storage enabled.
+2. Open **Stellar-Hegemony.html** in a current desktop browser with WebAssembly and local storage enabled.
 3. Register your company and follow the operations briefing at Headquarters. **Continue** advances one day.
 
 The game works offline. Your browser saves the campaign locally. Keep the same browser profile and file location to help retain your save. Clearing browser data or moving the file can make a campaign unavailable.
 
-**Start a fresh campaign for this build.** It uses a separate browser save and leaves earlier campaigns untouched.
+**Continuing from v0.5.0** — The save format is unchanged. For a local campaign, back up your previous HTML file and put the new game at the same path under the same filename. Open it in the same browser profile. A new path can start a separate campaign.
 
 ## Choose a ship
 
@@ -72,3 +72,7 @@ Travel between systems uses light-years. Travel from a system's port to another 
 - Use **Production** to set mine output, **Assets & Fleet** to assign ships and **Personnel** to hire pilots. Check settlements in the inbox and delivery reports in Galactic News.
 
 This early build focuses on company management, production and shipping. Rival corporations and route hazards use initial tuning values. Territorial sovereignty and wider military campaigns remain in development.
+
+## Game artwork
+
+The ZIP includes the [Stellar Hegemony logo](Stellar-Hegemony.svg) as a transparent vector for dark backgrounds and the [app icon](Stellar-Hegemony-icon.png) as a PNG. The playable HTML file includes its own copy of the artwork and runs on its own.
