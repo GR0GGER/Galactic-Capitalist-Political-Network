@@ -2,7 +2,7 @@
 
 Found an independent company in the Solara system. Build a freight fleet, hire pilots and guard your trade routes under Helion Group law.
 
-## Play version 0.4.0 · Fleet Command
+## Play version 0.5.0 · Shipyard
 
 **[Download the playable ZIP](https://github.com/GR0GGER/Galactic-Capitalist-Political-Network/archive/refs/heads/main.zip)**
 
@@ -14,13 +14,33 @@ The game works offline. Your browser saves the campaign locally. Keep the same b
 
 **Start a fresh campaign for this build.** It uses a separate browser save and leaves earlier campaigns untouched.
 
+## Choose a ship
+
+Open **Assets & Fleet → Shipyard** and select a manufacturer. **Manufacturer profile** explains its approach, specialties and relative ratings. Pick a ship class to see its price, speeds, firepower and upkeep. The Shipyard offers 14 ships across four classes.
+
+| Manufacturer | What to look for |
+|---|---|
+| KOPPEL | A durable freighter with low operating costs for small loads |
+| RASK | More cargo per pilot on busy routes, with higher upkeep |
+| KRAUSS | Affordable escorts and armed freighters for risky routes |
+| VANTEX | High speed and firepower at a premium |
+| MOKO | A low-cost delivery ship with light defenses |
+| AURELIA | A civilian portfolio to browse while passenger services are in development |
+| MERIDIAN | Fast long-distance freighters and a fast escort for frontier routes |
+
+**Compare ships** lets you change the class, destination and pilot skill. For freight, enter the available steel or leave it blank for a full hold. Select a manufacturer name or arrow to inspect the offer and review your remaining cash before confirming a purchase.
+
+Try comparing KOPPEL and RASK light freighters to Haven in Kepler with pilot skill 30 and standard pay. With 20 steel, the four-day round trip earns ₡500 for KOPPEL and ₡412 for RASK. Fill the RASK hold with 32 steel and it earns ₡760. These estimates include wages and maintenance and assume a safe trip.
+
 ## Send your first convoy
 
-1. Open **Assets & Fleet → Shipyard** and purchase an Atlas freighter. Buy a small fighter if you want an escort.
+1. Open **Assets & Fleet → Shipyard** and purchase a KOPPEL light freighter. Buy a KRAUSS fighter if you want an escort.
 2. Open **Personnel** and hire a pilot for each ship. Pilot skill improves flight speed and firepower.
 3. In **Assets & Fleet**, select **Create fleet**, enter a name and select your ships. Fighters serve as guards automatically. Freighters combine their cargo holds.
 4. Select the destination system and planet. **Trade** buys steel automatically and sells it at the destination price. **Distribution** takes steel from your inventory to a depot you own. You can sell depot stock under **Stations**.
-5. Check the fleet's payroll, projected margin and route security. Choose **Start recurring route** and advance time with **Continue**.
+5. Check the fleet's payroll, maintenance, projected margin and route security. Choose **Start recurring route** and advance time with **Continue**.
+
+Every employed pilot earns daily pay. Ships incur maintenance only on travel days, including delays. Unpaid amounts carry over in **Finances**.
 
 Change the roster with **Edit fleet** while docked. **Stop service** lets a shipment in transit finish. Disbanding a stopped fleet frees its ships and keeps your pilots employed.
 
@@ -30,7 +50,7 @@ Each loaded round trip from Solara to another system has independent risks of a 
 
 - Freighter weapons and fighter escorts deter attacks and can repel attackers. A ship protects only its own fleet.
 - Pay mine taxes, complete interstellar deliveries and open depots in other systems to gain political influence. Influence reduces both threats, with a stronger effect on corporate ambushes.
-- If pirates get through they steal half the cargo, rounded up. A successful corporate ambush adds two days of travel and payroll.
+- If pirates get through they steal half the cargo, rounded up. A successful corporate ambush adds two days of travel, payroll and maintenance.
 - **Military** compares the risks for each fleet and tracks prevented attacks, battles, missing cargo and delays. **Galactic News** and the **Inbox** report events as they happen.
 
 ## Explore the galaxy
