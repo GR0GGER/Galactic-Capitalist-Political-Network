@@ -2,7 +2,7 @@
 
 Found an independent company in the Solara system. Build a freight fleet, hire pilots and guard your trade routes under Helion Group law.
 
-## Play version 0.5.1
+## Play version 0.6.0
 
 **[Download the playable ZIP](https://github.com/GR0GGER/Galactic-Capitalist-Political-Network/archive/refs/heads/main.zip)**
 
@@ -12,7 +12,29 @@ Found an independent company in the Solara system. Build a freight fleet, hire p
 
 The game works offline. Your browser saves the campaign locally. Keep the same browser profile and file location to help retain your save. Clearing browser data or moving the file can make a campaign unavailable.
 
-**Continuing from v0.5.0** — The save format is unchanged. For a local campaign, back up your previous HTML file and put the new game at the same path under the same filename. Open it in the same browser profile. A new path can start a separate campaign.
+**Version 0.6.0 starts a fresh campaign.** Earlier saves stay separate.
+
+## Make your first delivery
+
+You start with **₡2,330**. You have no ships, hired pilots, cargo or stations. The port at Aurelia in Solara is open to you. Waiting before hiring earns no income.
+
+1. Open **Assets & Fleet → Shipyard** and buy the **MOKO light freighter** for ₡1,850. Keep the remaining ₡480 for the voyage.
+2. Hire a pilot under **Personnel**. Hiring has no upfront cost. Wages start as soon as you advance time, even while docked.
+3. Before advancing, open **Assets & Fleet → Create fleet**, enter a name, select your freighter and form the fleet.
+4. Choose **Trade** to **Haven in Kepler**. Check pay, upkeep and route security, then select **Start recurring route**. The fleet buys steel automatically. Leave the manual market for later.
+5. Advance one day at a time with **Continue**. Check **Finances** or the **Inbox** as the ship travels and when it returns.
+
+Here is a four-day round trip with the first listed pilot, standard pay and no attacks.
+
+| Transaction | Cash change | Balance |
+|---|---:|---:|
+| Starting treasury | | ₡2,330 |
+| MOKO light freighter | −₡1,850 | ₡480 |
+| Eight steel at ₡35 | −₡280 | ₡200 |
+| Four days of pilot pay and upkeep | −₡76 | ₡124 |
+| Delivery at ₡64 per steel | +₡512 | **₡636** |
+
+The ₡200 reserve covers any starting applicant on this route, even with both benefits and a two-day ambush delay. Extra purchases, longer routes and time spent docked after hiring can use up this reserve. Pirates can cut the delivery payment in half.
 
 ## Choose a ship
 
@@ -32,17 +54,12 @@ Open **Assets & Fleet → Shipyard** and select a manufacturer. **Manufacturer p
 
 Try comparing KOPPEL and RASK light freighters to Haven in Kepler with pilot skill 30 and standard pay. With 20 steel, the four-day round trip earns ₡500 for KOPPEL and ₡412 for RASK. Fill the RASK hold with 32 steel and it earns ₡760. These estimates include wages and maintenance and assume a safe trip.
 
-## Send your first convoy
+## Grow your company
 
-1. Open **Assets & Fleet → Shipyard** and purchase a KOPPEL light freighter. Buy a KRAUSS fighter if you want an escort.
-2. Open **Personnel** and hire a pilot for each ship. Pilot skill improves flight speed and firepower.
-3. In **Assets & Fleet**, select **Create fleet**, enter a name and select your ships. Fighters serve as guards automatically. Freighters combine their cargo holds.
-4. Select the destination system and planet. **Trade** buys steel automatically and sells it at the destination price. **Distribution** takes steel from your inventory to a depot you own. You can sell depot stock under **Stations**.
-5. Check the fleet's payroll, maintenance, projected margin and route security. Choose **Start recurring route** and advance time with **Continue**.
-
-Every employed pilot earns daily pay. Ships incur maintenance only on travel days, including delays. Unpaid amounts carry over in **Finances**.
-
-Change the roster with **Edit fleet** while docked. **Stop service** lets a shipment in transit finish. Disbanding a stopped fleet frees its ships and keeps your pilots employed.
+- Trade pays when the fleet returns. Recurring routes buy the next load when you advance again. **Distribution** takes steel from your inventory to a depot you own. Sell depot stock under **Stations**.
+- As you expand, hire one pilot per ship. Use **Edit fleet** while docked to combine freighters or assign fighters as guards. **Stop service** lets a shipment in transit finish. Disbanding a stopped fleet frees its ships and keeps your pilots employed.
+- Every employed pilot earns daily pay. Ships incur maintenance only on travel days, including delays. Unpaid amounts carry over in **Finances**.
+- Once you can afford it, buy **Solara Mine** for ₡3,000 under **Production**. Keep extra cash available for extraction and shipping. Set your daily output and check the forecast before advancing.
 
 ## Protect your routes
 
@@ -59,7 +76,7 @@ The Galaxy Map fills your workspace. Use the expand icon to hide the sidebar and
 
 - Drag to pan. Zoom with the mouse wheel, pinch or use the plus and minus controls. Select the crosshair to fit the map.
 - Zoom in over a star, double-click it or select **Explore system** to see its planets. Zoom out or use the back arrow to return.
-- Select a planet to inspect its orbit, population and depot. **Plan a route here** fills in the system and planet in Assets & Fleet. Your home station is on Aurelia in Solara.
+- Select a planet to inspect its orbit, population and depot. **Plan a route here** fills in the system and planet in Assets & Fleet. Fleets depart from the public port on Aurelia in Solara.
 - Corporate borders follow connected systems with a shared owner. Trade lanes and territorial influence can be toggled separately. Mint lines mark your active services.
 
 Travel between systems uses light-years. Travel from a system's port to another planet uses astronomical units (AU). Orbits are schematic and positions are fixed. Each system has one populated port and one steel price.
