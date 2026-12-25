@@ -1,8 +1,8 @@
 # Galactic Capitalist
 
-Found an independent company in the Solara system. Buy a ship, hire a pilot, and run trade routes under Helion Group law.
+Found an independent company in the Solara system. Build a freight fleet, hire pilots and guard your trade routes under Helion Group law.
 
-## Play version 0.3.0 · Solar Systems
+## Play version 0.4.0 · Fleet Command
 
 **[Download the playable ZIP](https://github.com/GR0GGER/Galactic-Capitalist-Political-Network/archive/refs/heads/main.zip)**
 
@@ -11,6 +11,27 @@ Found an independent company in the Solara system. Buy a ship, hire a pilot, and
 3. Register your company and follow the operations briefing at Headquarters. **Continue** advances one day.
 
 The game works offline. Your browser saves the campaign locally. Keep the same browser profile and file location to help retain your save. Clearing browser data or moving the file can make a campaign unavailable.
+
+**Start a fresh campaign for this build.** It uses a separate browser save and leaves earlier campaigns untouched.
+
+## Send your first convoy
+
+1. Open **Assets & Fleet → Shipyard** and purchase an Atlas freighter. Buy a small fighter if you want an escort.
+2. Open **Personnel** and hire a pilot for each ship. Pilot skill improves flight speed and firepower.
+3. In **Assets & Fleet**, select **Create fleet**, enter a name and select your ships. Fighters serve as guards automatically. Freighters combine their cargo holds.
+4. Select the destination system and planet. **Trade** buys steel automatically and sells it at the destination price. **Distribution** takes steel from your inventory to a depot you own. You can sell depot stock under **Stations**.
+5. Check the fleet's payroll, projected margin and route security. Choose **Start recurring route** and advance time with **Continue**.
+
+Change the roster with **Edit fleet** while docked. **Stop service** lets a shipment in transit finish. Disbanding a stopped fleet frees its ships and keeps your pilots employed.
+
+## Protect your routes
+
+Each loaded round trip from Solara to another system has independent risks of a pirate attack and a corporate ambush. A local flight inside Solara is safe from both.
+
+- Freighter weapons and fighter escorts deter attacks and can repel attackers. A ship protects only its own fleet.
+- Pay mine taxes, complete interstellar deliveries and open depots in other systems to gain political influence. Influence reduces both threats, with a stronger effect on corporate ambushes.
+- If pirates get through they steal half the cargo, rounded up. A successful corporate ambush adds two days of travel and payroll.
+- **Military** compares the risks for each fleet and tracks prevented attacks, battles, missing cargo and delays. **Galactic News** and the **Inbox** report events as they happen.
 
 ## Explore the galaxy
 
@@ -23,8 +44,6 @@ The Galaxy Map fills your workspace. Use the expand icon to hide the sidebar and
 
 Travel between systems uses light-years. Travel from a system's port to another planet uses astronomical units (AU). Orbits are schematic and positions are fixed. Each system has one populated port and one steel price.
 
-If you played v0.2.0, keep the same browser and HTML file path to retain your local save. Prior routes and depots now point to the inhabited port in their original system.
-
 ## Manage your company
 
 - Select your crest at the top of the sidebar to open **Company Profile**. On a small screen, open the menu first.
@@ -32,4 +51,4 @@ If you played v0.2.0, keep the same browser and HTML file path to retain your lo
 - Employment policies affect future payroll and popularity. Starting bonuses apply once. Political beliefs are saved for future governance.
 - Use **Production** to set mine output, **Assets & Fleet** to assign ships and **Personnel** to hire pilots. Check settlements in the inbox and delivery reports in Galactic News.
 
-This early build focuses on company management, production and shipping. Territorial sovereignty and military conflict remain in development.
+This early build focuses on company management, production and shipping. Rival corporations and route hazards use initial tuning values. Territorial sovereignty and wider military campaigns remain in development.
