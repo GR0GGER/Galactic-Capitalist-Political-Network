@@ -2,7 +2,7 @@
 
 Found an independent company in the Solara system. Build a freight fleet, hire pilots and guard your trade routes under Helion Group law.
 
-## Play version 0.6.0
+## Play version 0.6.1
 
 **[Download the playable ZIP](https://github.com/GR0GGER/Galactic-Capitalist-Political-Network/archive/refs/heads/main.zip)**
 
@@ -12,7 +12,7 @@ Found an independent company in the Solara system. Build a freight fleet, hire p
 
 The game works offline. Your browser saves the campaign locally. Keep the same browser profile and file location to help retain your save. Clearing browser data or moving the file can make a campaign unavailable.
 
-**Version 0.6.0 starts a fresh campaign.** Earlier saves stay separate.
+**Upgrading from 0.6.0?** Copy the new HTML file over the old one in the same folder and use the same browser profile to continue your campaign.
 
 ## Make your first delivery
 
@@ -37,6 +37,10 @@ Here is a four-day round trip with the first listed pilot, standard pay and no a
 The ₡200 reserve covers any starting applicant on this route, even with both benefits and a two-day ambush delay. Extra purchases, longer routes and time spent docked after hiring can use up this reserve. Pirates can cut the delivery payment in half.
 
 ## Choose a ship
+
+![The MOKO light freighter with a one-seat pressure cabin, a patched cargo hold and two exposed engines](MOKO-light.webp)
+
+MOKO gives the pilot just enough room to sit. The sealed hold carries eight units of steel, and the two engines cost just ₡1 per travel day to maintain. Check the danger estimates before sending this lightly armed ship out alone.
 
 Open **Assets & Fleet → Shipyard** and select a manufacturer. **Manufacturer profile** explains its approach, specialties and relative ratings. Pick a ship class to see its price, speeds, firepower and upkeep. The Shipyard offers 14 ships across four classes.
 
