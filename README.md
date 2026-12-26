@@ -2,7 +2,7 @@
 
 Found an independent company in the Solara system. Build a freight fleet, hire pilots and guard your trade routes under Helion Group law.
 
-## Play version 0.6.1
+## Play version 0.7.0
 
 **[Download the playable ZIP](https://github.com/GR0GGER/Galactic-Capitalist-Political-Network/archive/refs/heads/main.zip)**
 
@@ -12,7 +12,7 @@ Found an independent company in the Solara system. Build a freight fleet, hire p
 
 The game works offline. Your browser saves the campaign locally. Keep the same browser profile and file location to help retain your save. Clearing browser data or moving the file can make a campaign unavailable.
 
-**Upgrading from 0.6.0?** Copy the new HTML file over the old one in the same folder and use the same browser profile to continue your campaign.
+**Version 0.7.0 starts a fresh campaign.** It uses a separate save slot and leaves previous campaigns untouched.
 
 ## Make your first delivery
 
@@ -60,10 +60,23 @@ Try comparing KOPPEL and RASK light freighters to Haven in Kepler with pilot ski
 
 ## Grow your company
 
-- Trade pays when the fleet returns. Recurring routes buy the next load when you advance again. **Distribution** takes steel from your inventory to a depot you own. Sell depot stock under **Stations**.
+- Trade pays when the fleet returns. Recurring routes buy the next load when you advance again. **Distribution** takes steel from your Solara inventory to a depot you own. Sell depot stock under **Stations**.
 - As you expand, hire one pilot per ship. Use **Edit fleet** while docked to combine freighters or assign fighters as guards. **Stop service** lets a shipment in transit finish. Disbanding a stopped fleet frees its ships and keeps your pilots employed.
 - Every employed pilot earns daily pay. Ships incur maintenance only on travel days, including delays. Unpaid amounts carry over in **Finances**.
-- Once you can afford it, buy **Solara Mine** for ₡3,000 under **Production**. Keep extra cash available for extraction and shipping. Set your daily output and check the forecast before advancing.
+
+## Buy or build a mine
+
+Choose **Production → Buy mine** to open the Galaxy Map with **Mine sites** enabled. You can compare all 39 sites from the first day.
+
+![The new and used mine offers on Cinder in the Solara system](Mine-survey.webp)
+
+Hover over a system to see the planets, prices and daily steel output. Select a system to pin the list, then select a planet. You can also zoom in and hover over any planet marked with a pickaxe. On touchscreens, tap to inspect a system or planet.
+
+A new mine costs around **₡2.6 million**. A used mine costs less and produces less steel. Your company can operate one mine in this build. Pick an offer to review the balance and confirm the purchase.
+
+- Set daily output and assign staffed fleets in **Production**. Each fleet can make one local trip per day to sell steel at the exchange. Release a fleet before changing ships or assigning a trade route.
+- Sites produce **151–198 steel per day** at full output. A KOPPEL superfreighter carries 84 steel. On Cinder, two can move all 165 steel from a used mine. A new mine produces 184, leaving 16 in storage if those same ships handle the load and demand covers it.
+- Budget for extraction, payroll and maintenance. Production defaults to the highest affordable rate, even without haulers. Steel that cannot be shipped or sold stays on site. The top bar includes that stock. Only steel stored at the public port is available for distribution from Solara.
 
 ## Protect your routes
 
